@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS public.apod_daily (\n    apod_date DATE PRIMARY KEY,\n    title TEXT NOT NULL,\n    media_url TEXT NOT NULL,\n    explanation TEXT NOT NULL,\n    service_version TEXT,\n    hdurl TEXT,\n    created_at TIMESTAMPTZ DEFAULT NOW()\n);\n
